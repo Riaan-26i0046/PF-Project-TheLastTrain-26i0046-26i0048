@@ -1,0 +1,20 @@
+You win.
+Your score is: 480/520
+Energy left is: 9
+Time left is: 4
+Objective 0 (OBJ_MASTER_KEY): done
+Objective 1 (OBJ_CLUE_4): done
+Objective 2 (OBJ_CLUE_2): done
+Objective 3 (OBJ_CLUE_7): done
+Objective 4 (OBJ_CABINET_UNLOCKED): done
+Objective 5 (OBJ_TRAIN_KEY): done
+Objective 6 (OBJ_FUSE_COLLECTED): not done
+Objective 7 (OBJ_FUSE_INSTALLED): not done
+Objective 8 (OBJ_LIFT_PASS): not done
+Objective 9 (OBJ_LIFT2_ACTIVE): not done
+Objective 10 (OBJ_PASSENGER_RESCUED): done
+Objective 11 (OBJ_CAT_CARRIER): done
+Objective 12 (OBJ_CAT_SECURED): done
+Objective 13 (OBJ_TRAIN_PREPARED): done
+Objective 14 (OBJ_MISSION_WON): done
+Objective 15 (OBJ_MISSION_FAILED): not done

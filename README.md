@@ -1,18 +1,27 @@
-# The Last Train - Programming Fundamentals Project (Procedural / No Structs)
+# The Last Train
 
-CS-1002: Programming Fundamentals (AI & DS)
+C++17 console simulation for the PF project.
 
-## Architecture Overview
-This project strictly follows primitive procedural programming concepts:
-- **No Structs / No OOP**: All variables, game statuses, inventory, and building rooms are stored in primitive types (`int`, `char`, `bool`) and multi-dimensional parallel arrays.
-- `include/`: Modular C++ header definitions (`config.h`, `state.h`, `level.h`, `simulator.h`, `physics.h`, `switches.h`, `logger.h`, `util.h`, `viewer_iface.h`).
-- `src/core/`: Modular implementation files.
-- `data/`: Building map (`building.txt`) and configuration (`initial-state.txt`).
-- `out/`: Runtime save states (`savegame.txt`) and session summary reports (`game_summary.txt`).
-- `docs/`: Blueprint diagrams (`Project_Diagram.jpg`) and documentation.
-
-## Build Instructions (g++ C++17)
-```bash
+## Build
 g++ -std=c++17 -Wall -Wextra -Iinclude src/core/*.cpp -o last_train
+
+## Run
 ./last_train
-```
+(or with the sample input: ./last_train < data/test_input.txt)
+
+## Check determinism
+Run the sample input twice and compare the outputs:
+
+./last_train < data/test_input.txt > run1.txt
+./last_train < data/test_input.txt > run2.txt
+diff run1.txt run2.txt
+
+No output from diff means both runs are identical. The game also writes
+out/savegame.txt and out/game_summary.txt.
+
+## Folders
+- include: header files
+- src/core: source files
+- data: building.txt, initial-state.txt, test_input.txt
+- out: sample run output (savegame.txt, game_summary.txt)
+- docs: diagrams and console screenshot
